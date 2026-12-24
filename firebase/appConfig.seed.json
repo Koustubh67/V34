@@ -1,0 +1,22 @@
+{
+  "pricingPresets": {
+    "tiers": [
+      { "tierName": "Standard Matte",  "finish": "Matte",    "avgPricePerLiter": 260, "defaultCoverage": 11,   "currencySymbol": "₹" },
+      { "tierName": "Washable Satin",  "finish": "Satin",    "avgPricePerLiter": 380, "defaultCoverage": 10,   "currencySymbol": "₹" },
+      { "tierName": "Luxury Silk",     "finish": "Eggshell", "avgPricePerLiter": 560, "defaultCoverage": 10.5, "currencySymbol": "₹" },
+      { "tierName": "Primer",          "finish": "Primer",   "avgPricePerLiter": 190, "defaultCoverage": 9.5,  "currencySymbol": "₹" },
+      { "tierName": "Standard Matte",  "finish": "Matte",    "avgPricePerLiter": 9.5, "defaultCoverage": 11,   "currencySymbol": "$" },
+      { "tierName": "Washable Satin",  "finish": "Satin",    "avgPricePerLiter": 12.5,"defaultCoverage": 10,   "currencySymbol": "$" },
+      { "tierName": "Luxury Silk",     "finish": "Eggshell", "avgPricePerLiter": 17,  "defaultCoverage": 10.5, "currencySymbol": "$" },
+      { "tierName": "Primer",          "finish": "Primer",   "avgPricePerLiter": 7.5, "defaultCoverage": 9.5,  "currencySymbol": "$" },
+      { "tierName": "Standard Matte",  "finish": "Matte",    "avgPricePerLiter": 9,   "defaultCoverage": 11,   "currencySymbol": "€" },
+      { "tierName": "Washable Satin",  "finish": "Satin",    "avgPricePerLiter": 12,  "defaultCoverage": 10,   "currencySymbol": "€" },
+      { "tierName": "Luxury Silk",     "finish": "Eggshell", "avgPricePerLiter": 16,  "defaultCoverage": 10.5, "currencySymbol": "€" },
+      { "tierName": "Primer",          "finish": "Primer",   "avgPricePerLiter": 7,   "defaultCoverage": 9.5,  "currencySymbol": "€" },
+      { "tierName": "Standard Matte",  "finish": "Matte",    "avgPricePerLiter": 8,   "defaultCoverage": 11,   "currencySymbol": "£" },
+      { "tierName": "Washable Satin",  "finish": "Satin",    "avgPricePerLiter": 11,  "defaultCoverage": 10,   "currencySymbol": "£" },
+      { "tierName": "Luxury Silk",     "finish": "Eggshell", "avgPricePerLiter": 15,  "defaultCoverage": 10.5, "currencySymbol": "£" },
+      { "tierName": "Primer",          "finish": "Primer",   "avgPricePerLiter": 6,   "defaultCoverage": 9.5,  "currencySymbol": "£" }
+    ]
+  }
+}

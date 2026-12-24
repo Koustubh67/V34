@@ -1,0 +1,32 @@
+{
+  "rules": {
+    "appConfig": {
+      ".read": "auth != null",
+      ".write": false
+    },
+    "showcase": {
+      ".read": true,
+      ".write": false
+    },
+    "users": {
+      "$uid": {
+        ".read": "auth != null && auth.uid === $uid",
+        ".write": "auth != null && auth.uid === $uid",
+        "projects": {
+          "$projectId": {
+            "name": {
+              ".validate": "newData.isString() && newData.val().length <= 200"
+            },
+            "rooms": {
+              "$roomId": {
+                "name": {
+                  ".validate": "newData.isString() && newData.val().length <= 200"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
