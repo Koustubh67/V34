@@ -1,6 +1,6 @@
-name: PaintPlan
+name: "AVl-T Connect"
 options:
-  bundleIdPrefix: com.test
+  bundleIdPrefix: com.buihuuminh
   deploymentTarget:
     iOS: "17.0"
   createIntermediateGroups: true
@@ -18,24 +18,28 @@ packages:
     from: "12.0.0"
 
 targets:
-  PaintPlan:
+  "AVl-T Connect":
     type: application
     platform: iOS
     sources:
-      - path: PaintPlan
+      - path: "AVl-T Connect"
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: com.test.build
-        PRODUCT_NAME: PaintPlan
+        PRODUCT_BUNDLE_IDENTIFIER: com.buihuuminh.avitconnect
+        PRODUCT_NAME: "AVl-T Connect"
+        PRODUCT_MODULE_NAME: AVlTConnect
         TARGETED_DEVICE_FAMILY: "1,2"
         GENERATE_INFOPLIST_FILE: YES
-        INFOPLIST_KEY_CFBundleDisplayName: PaintPlan
-        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        # Only the launch screen (logo on navy) lives here; every other key is generated below.
+        INFOPLIST_FILE: "AVl-T Connect/Info.plist"
+        INFOPLIST_KEY_CFBundleDisplayName: "AVl-T Connect"
+        # Hidden on the launch screen only; SwiftUI shows it again when the app opens (RootView).
+        INFOPLIST_KEY_UIStatusBarHidden: YES
         INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
         INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: UIInterfaceOrientationPortrait
         INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
-        INFOPLIST_KEY_NSCameraUsageDescription: "PaintPlan uses the camera to photograph your room for color previews and to scan wall dimensions with LiDAR."
-        INFOPLIST_KEY_NSPhotoLibraryUsageDescription: "PaintPlan lets you pick a room photo to preview paint colors. Photos stay on your device."
+        INFOPLIST_KEY_NSCameraUsageDescription: "AVl-T Connect uses the camera to photograph your room for color previews and to scan wall dimensions with LiDAR."
+        INFOPLIST_KEY_NSPhotoLibraryUsageDescription: "AVl-T Connect lets you pick a room photo to preview paint colors. Photos stay on your device."
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
         ENABLE_PREVIEWS: YES
@@ -48,41 +52,41 @@ targets:
       - package: Firebase
         product: FirebaseRemoteConfig
 
-  PaintPlanTests:
+  "AVl-T ConnectTests":
     type: bundle.unit-test
     platform: iOS
     sources:
-      - path: PaintPlanTests
+      - path: "AVl-T ConnectTests"
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: com.test.build.tests
+        PRODUCT_BUNDLE_IDENTIFIER: com.buihuuminh.avitconnect.tests
         GENERATE_INFOPLIST_FILE: YES
-        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/PaintPlan.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PaintPlan"
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/AVl-T Connect.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/AVl-T Connect"
         BUNDLE_LOADER: "$(TEST_HOST)"
     dependencies:
-      - target: PaintPlan
+      - target: "AVl-T Connect"
 
-  PaintPlanUITests:
+  "AVl-T ConnectUITests":
     type: bundle.ui-testing
     platform: iOS
     sources:
-      - path: PaintPlanUITests
+      - path: "AVl-T ConnectUITests"
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: com.test.build.uitests
+        PRODUCT_BUNDLE_IDENTIFIER: com.buihuuminh.avitconnect.uitests
         GENERATE_INFOPLIST_FILE: YES
-        TEST_TARGET_NAME: PaintPlan
+        TEST_TARGET_NAME: "AVl-T Connect"
     dependencies:
-      - target: PaintPlan
+      - target: "AVl-T Connect"
 
 schemes:
-  PaintPlan:
+  "AVl-T Connect":
     build:
       targets:
-        PaintPlan: all
-        PaintPlanTests: [test]
-        PaintPlanUITests: [test]
+        "AVl-T Connect": all
+        "AVl-T ConnectTests": [test]
+        "AVl-T ConnectUITests": [test]
     test:
       targets:
-        - PaintPlanTests
-        - PaintPlanUITests
+        - "AVl-T ConnectTests"
+        - "AVl-T ConnectUITests"

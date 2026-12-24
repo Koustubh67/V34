@@ -3,7 +3,7 @@
 import assert from "node:assert/strict";
 import { handle, sanitize, parseSuggestions, verifyFirebaseToken, resetJwksCache } from "./src/index.js";
 
-const env = { FIREBASE_PROJECT_ID: "paintplan-3ad98", GEMINI_API_KEY: "test-key" };
+const env = { FIREBASE_PROJECT_ID: "avl-t-connect", GEMINI_API_KEY: "test-key" };
 const okDeps = (extra = {}) => ({ verifyToken: async () => ({ uid: "u1" }), fetch: async () => { throw new Error("no network"); }, ...extra });
 const req = (body, headers = {}, method = "POST", path = "/suggest") =>
   new Request(`https://x.test${path}`, { method, headers: { authorization: "Bearer t", ...headers }, body: method === "POST" ? (typeof body === "string" ? body : JSON.stringify(body)) : undefined });
@@ -94,7 +94,7 @@ const jwksFetch = async () => new Response(JSON.stringify({ keys: [jwk] }));
 const now = Math.floor(Date.now() / 1000);
 async function makeToken(claims, kid = "k1") {
   const h = b64u(JSON.stringify({ alg: "RS256", kid, typ: "JWT" }));
-  const p = b64u(JSON.stringify({ aud: "paintplan-3ad98", iss: "https://securetoken.google.com/paintplan-3ad98", sub: "user-9", iat: now, exp: now + 3600, ...claims }));
+  const p = b64u(JSON.stringify({ aud: "avl-t-connect", iss: "https://securetoken.google.com/avl-t-connect", sub: "user-9", iat: now, exp: now + 3600, ...claims }));
   const sig = await crypto.subtle.sign("RSASSA-PKCS1-v1_5", privateKey, new TextEncoder().encode(`${h}.${p}`));
   return `${h}.${p}.${b64u(sig)}`;
 }

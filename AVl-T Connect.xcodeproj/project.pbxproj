@@ -1,0 +1,895 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		094B4F6AE1352C16B2B40012 /* RoomDetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D91C0EA34B8817D8D48024E6 /* RoomDetailViewModel.swift */; };
+		097570C67C330070FDD586ED /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 694AE73178ACA263D240FF6A /* SettingsView.swift */; };
+		0F146E692B4C578A7B373832 /* GuidedFlowViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D69E79AE687D903E0C77E24 /* GuidedFlowViewModelTests.swift */; };
+		11ACFA678DEDFB8E012192CC /* Showcase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04C0427F4C3788211250D48B /* Showcase.swift */; };
+		127753D8A08B875B014D04E0 /* EstimateBreakdownView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 344900CA0884CCDF239A9F35 /* EstimateBreakdownView.swift */; };
+		13D2DAD3862FE17702282762 /* DesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = D37631DAA528979CE39288FE /* DesignSystem.swift */; };
+		1A6C2FC896D28FB3F86C3171 /* Room.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41C617BAC3AB9C0292F5C436 /* Room.swift */; };
+		1A872A47EF75D002218B945D /* QuickEstimateDraftTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9DBCBD1E47ABF8473F0FB606 /* QuickEstimateDraftTests.swift */; };
+		1D25572A0D7A6708FEDC1BCC /* ProjectDetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BDD604641665513393439E18 /* ProjectDetailViewModel.swift */; };
+		1D780943B215BA9795BAE801 /* LaunchViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = A32F0550F50D8FB21AC2F334 /* LaunchViews.swift */; };
+		1DC426A0B71903B03883ED00 /* RoomEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4EFB754DE62AA9D9E3D64CFF /* RoomEditorView.swift */; };
+		204C29FFDD066A304BC923A2 /* WallVisualizerService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A2750F4CDFF0765612A81E8 /* WallVisualizerService.swift */; };
+		22593C46C865117AE858394A /* ProjectListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D292ACF407F5AACA54A1F43 /* ProjectListViewModel.swift */; };
+		22D89E554B9D4A80DE49AD2A /* FirebaseRemoteConfig in Frameworks */ = {isa = PBXBuildFile; productRef = FB49DB434458AFD0BC15A680 /* FirebaseRemoteConfig */; };
+		24577A2F4A4E4CD8F25311F9 /* ProjectStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03F7666A16D6C8F3BC80C44A /* ProjectStore.swift */; };
+		2593673D9BE2D116E6AA4035 /* Opening.swift in Sources */ = {isa = PBXBuildFile; fileRef = 598E1B4D566CDE66C99BC8BA /* Opening.swift */; };
+		270F216407DCED4C2F37D926 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 4DA57DA6C5E9CBEE313F850B /* FirebaseAuth */; };
+		2818B317380D454685EDCB28 /* ColorsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3183D3CE43D9B0D90D13622A /* ColorsView.swift */; };
+		28711D6C9C937B9941965F68 /* ShowcaseLookup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F77FAF7DC9E57A40458C80A /* ShowcaseLookup.swift */; };
+		28CF3428A6BBF60486F396F5 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 98A07BAE31C067FF9571D49D /* GoogleService-Info.plist */; };
+		2ACE3D65412103482F3B2F45 /* AVlTConnectApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF84FACDA5C67E2849A5576A /* AVlTConnectApp.swift */; };
+		2AF69E863390D7CB282CC800 /* ColorAdvisor.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF02637E73872D8B8AAEA88B /* ColorAdvisor.swift */; };
+		323B68F40DF03401D89F2B07 /* RoomVisualizerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F02237EFC97D92DBF6E0BDF /* RoomVisualizerView.swift */; };
+		3A1C830E7A786BE6A031AE00 /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B10B62390252D9542C995FA /* Components.swift */; };
+		418204E3B53593527411F50A /* ProjectDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DCA78E8076EAAF5BCE9679B /* ProjectDetailView.swift */; };
+		428D528900121687E946D337 /* QuickEstimateUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADDAB94FD2130AE7B2629367 /* QuickEstimateUITests.swift */; };
+		44F93F3B609123ED29767C1A /* WallVisualizerServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB97492FD8030A9B87DC36BA /* WallVisualizerServiceTests.swift */; };
+		46F1E7E0C77AEA610C556D36 /* ProjectSummaryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93EBE81492F761C5CE0C4882 /* ProjectSummaryView.swift */; };
+		49FB8AE29113BC6103DE77A1 /* RoomScanView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53E6F010B1BB641EBA96FBFC /* RoomScanView.swift */; };
+		4C2EAE73E81F925587CB9BD6 /* AppDependencies.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD6AFEA8518ADFE8B55BB7DE /* AppDependencies.swift */; };
+		50F51289A3E7B5CC7A0BA205 /* ColorAdvisorSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BFF3905AD774BAB06A95DD7 /* ColorAdvisorSheet.swift */; };
+		54939DE9AE9B2061A9F30511 /* ShowcaseTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61875FF7E4EFC6E596B31A20 /* ShowcaseTests.swift */; };
+		578C8DB768774761F339785F /* Wall.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF75AE615E0F6014F78FB5B7 /* Wall.swift */; };
+		581FEAC941179280D77EFF06 /* AVlTConnectFlowUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = DFCE3658FB84B0FD3C918552 /* AVlTConnectFlowUITests.swift */; };
+		5A3D8FFC8DA9BA1C7BF00FE9 /* ColorPickerSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61BF55612D96F4EE8511F3FD /* ColorPickerSheet.swift */; };
+		5BEA3FAE15153B3D96D9D360 /* LaunchGateModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A573FCFB53C72B9270063EF6 /* LaunchGateModel.swift */; };
+		66F115BEDE6283D12F2A8D2A /* SettingsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91E64171CA46182C178560FF /* SettingsViewModel.swift */; };
+		682700419E84CA7DDF621F6A /* PaintCalculatorEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38E847755F8FEF6AE203F4D9 /* PaintCalculatorEngineTests.swift */; };
+		6A6422DFE1582EBCAA766D65 /* Units.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2480C47C60CFF42EE549EED /* Units.swift */; };
+		6D39B15249D796418679BDAE /* AuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D17A1DFDF95BA963C63E8A30 /* AuthService.swift */; };
+		6FA5C89418DB085EE868E2CA /* ShowcaseBrowserModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81C5568D12DD8B0B7670C25C /* ShowcaseBrowserModel.swift */; };
+		7811239D2EB65DA305FDDA30 /* DemoMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = C287B176B7CCE5B28D40F7B9 /* DemoMode.swift */; };
+		7D2AAECB47D485E554D03A60 /* AVlTConnectScreenshotTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5505B47AEC84C0079FEE1A6C /* AVlTConnectScreenshotTests.swift */; };
+		830E66B03CAA81526DEAAABA /* ExportServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D7CCA92EA53E61FF96B9CD6 /* ExportServiceTests.swift */; };
+		87EBBAB826915E0D5C4EB685 /* VisualizerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8453245738F3211EA253F67B /* VisualizerViewModel.swift */; };
+		8BE5F66E93E839CEC53EC934 /* DeductionSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36148E17811CFB123E2CD287 /* DeductionSheetView.swift */; };
+		8D111735275F5ACF7173EA12 /* ColorAdvisorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 117091621D20585467C4D402 /* ColorAdvisorTests.swift */; };
+		915DC3D503C3334572C1F95E /* ExportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8ECA889656BA4DC975F78FD1 /* ExportService.swift */; };
+		9D8C0107DC363D7FD8E2C438 /* Catalogs.swift in Sources */ = {isa = PBXBuildFile; fileRef = 75CC00567E0FAA7FEB75DDD7 /* Catalogs.swift */; };
+		9E2E47FAD33EB7EAD77710EB /* FirebaseDatabase in Frameworks */ = {isa = PBXBuildFile; productRef = 55F0775D66ACCAFD64F34E10 /* FirebaseDatabase */; };
+		B40DFB09387587378B497199 /* WallScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5053CBB0D0286794A7D4A385 /* WallScene.swift */; };
+		B7D60230DCD9DDC035E3196E /* ColorAdvisorViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B75670ED42B24A450EE65506 /* ColorAdvisorViewModel.swift */; };
+		B7FDAE92592BA6BB3DC47269 /* RoomScanService.swift in Sources */ = {isa = PBXBuildFile; fileRef = FEF4108A7F6B35B72081701D /* RoomScanService.swift */; };
+		BB86C8B8379B4A3549DE49C7 /* LocalImageStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8110B0A740CB73F4BC55D593 /* LocalImageStore.swift */; };
+		BFB7130C97E4FB4E8D001A00 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE6902D6B0BB13572A342C20 /* RootView.swift */; };
+		C9AF9270910BB11CD74EE08E /* PaintCalculatorEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD188B6A61A4059A23EE75E5 /* PaintCalculatorEngine.swift */; };
+		CB4896FDEF754F4F16F2A699 /* ShowcaseUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 435DCA4A7BA9290ECC382158 /* ShowcaseUITests.swift */; };
+		CD5DB6E718B04A37F445C897 /* Project.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9625EDC13A59A5232E325E6F /* Project.swift */; };
+		CDC5F4DE262BD6EE4578D665 /* WallVisualization.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36433A383DCC96ED0F36F1A2 /* WallVisualization.swift */; };
+		D202116A864593A34DC14B08 /* AppPreferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC899783122304CEE5C23A3C /* AppPreferences.swift */; };
+		D8482D53CC23563E7A077676 /* ColorMath.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5E7481012A201A3E8E19BD1 /* ColorMath.swift */; };
+		E0377E3D1641AD1972325966 /* EstimateSummaryViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5545C2B94C24198B9DAB1C16 /* EstimateSummaryViewModel.swift */; };
+		E15CAABDCB3F72E994717F23 /* ProjectRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3659A01FF5C006E1F675867B /* ProjectRepository.swift */; };
+		E25F3349BF4D6EE82696395A /* DisplayFormat.swift in Sources */ = {isa = PBXBuildFile; fileRef = 577AD0CDF9961B0680373894 /* DisplayFormat.swift */; };
+		E331518E0CEE3B23DDF67084 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7F01E9DCBEECF2D2F5C8C088 /* Assets.xcassets */; };
+		E9057149E03C3F3168C0D05D /* PaintEstimateResult.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5771F4EEA483A861E50E32CD /* PaintEstimateResult.swift */; };
+		ED60CD7FC1A0702D7516B9C8 /* ColorAdvice.swift in Sources */ = {isa = PBXBuildFile; fileRef = DCE5EAD70E1F1E70112CC920 /* ColorAdvice.swift */; };
+		EFA404E45FE61F47164D6C6D /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 264A2F7881E5F9B0ECE3761D /* Localizable.xcstrings */; };
+		F92837E2EDAEAA873B89951B /* ProjectListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A08411512C6034B0DC300E4 /* ProjectListView.swift */; };
+		FA6420B715959BF606C01A9E /* ResetTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E36D7B2950E62B7CB6698DE1 /* ResetTests.swift */; };
+		FF14DAF6B9B57D6E7ECD3BB8 /* ShowcaseView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 261177E8BD87D0B66E537AEE /* ShowcaseView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		54FC8F9A541DB8E4A288F4C4 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = FBC8CAE27B3A78E7B240E3CD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 833F1B2626667EB198A1D2E4;
+			remoteInfo = "AVl-T Connect";
+		};
+		6E602B220CB667D9BF5588F0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = FBC8CAE27B3A78E7B240E3CD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 833F1B2626667EB198A1D2E4;
+			remoteInfo = "AVl-T Connect";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		03F7666A16D6C8F3BC80C44A /* ProjectStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectStore.swift; sourceTree = "<group>"; };
+		04C0427F4C3788211250D48B /* Showcase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Showcase.swift; sourceTree = "<group>"; };
+		117091621D20585467C4D402 /* ColorAdvisorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorAdvisorTests.swift; sourceTree = "<group>"; };
+		261177E8BD87D0B66E537AEE /* ShowcaseView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShowcaseView.swift; sourceTree = "<group>"; };
+		264A2F7881E5F9B0ECE3761D /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		2D7CCA92EA53E61FF96B9CD6 /* ExportServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExportServiceTests.swift; sourceTree = "<group>"; };
+		2DCA78E8076EAAF5BCE9679B /* ProjectDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectDetailView.swift; sourceTree = "<group>"; };
+		2F02237EFC97D92DBF6E0BDF /* RoomVisualizerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoomVisualizerView.swift; sourceTree = "<group>"; };
+		3183D3CE43D9B0D90D13622A /* ColorsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorsView.swift; sourceTree = "<group>"; };
+		33DA88F1F02051EB6392152A /* AVl-T ConnectUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = "AVl-T ConnectUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		344900CA0884CCDF239A9F35 /* EstimateBreakdownView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EstimateBreakdownView.swift; sourceTree = "<group>"; };
+		36148E17811CFB123E2CD287 /* DeductionSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeductionSheetView.swift; sourceTree = "<group>"; };
+		36433A383DCC96ED0F36F1A2 /* WallVisualization.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WallVisualization.swift; sourceTree = "<group>"; };
+		3659A01FF5C006E1F675867B /* ProjectRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectRepository.swift; sourceTree = "<group>"; };
+		38E847755F8FEF6AE203F4D9 /* PaintCalculatorEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaintCalculatorEngineTests.swift; sourceTree = "<group>"; };
+		3F77FAF7DC9E57A40458C80A /* ShowcaseLookup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShowcaseLookup.swift; sourceTree = "<group>"; };
+		41C617BAC3AB9C0292F5C436 /* Room.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Room.swift; sourceTree = "<group>"; };
+		435DCA4A7BA9290ECC382158 /* ShowcaseUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShowcaseUITests.swift; sourceTree = "<group>"; };
+		4A08411512C6034B0DC300E4 /* ProjectListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectListView.swift; sourceTree = "<group>"; };
+		4EFB754DE62AA9D9E3D64CFF /* RoomEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoomEditorView.swift; sourceTree = "<group>"; };
+		5053CBB0D0286794A7D4A385 /* WallScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WallScene.swift; sourceTree = "<group>"; };
+		53E6F010B1BB641EBA96FBFC /* RoomScanView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoomScanView.swift; sourceTree = "<group>"; };
+		5505B47AEC84C0079FEE1A6C /* AVlTConnectScreenshotTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AVlTConnectScreenshotTests.swift; sourceTree = "<group>"; };
+		5545C2B94C24198B9DAB1C16 /* EstimateSummaryViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EstimateSummaryViewModel.swift; sourceTree = "<group>"; };
+		5771F4EEA483A861E50E32CD /* PaintEstimateResult.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaintEstimateResult.swift; sourceTree = "<group>"; };
+		577AD0CDF9961B0680373894 /* DisplayFormat.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DisplayFormat.swift; sourceTree = "<group>"; };
+		598E1B4D566CDE66C99BC8BA /* Opening.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Opening.swift; sourceTree = "<group>"; };
+		5D69E79AE687D903E0C77E24 /* GuidedFlowViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GuidedFlowViewModelTests.swift; sourceTree = "<group>"; };
+		61875FF7E4EFC6E596B31A20 /* ShowcaseTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShowcaseTests.swift; sourceTree = "<group>"; };
+		61BF55612D96F4EE8511F3FD /* ColorPickerSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorPickerSheet.swift; sourceTree = "<group>"; };
+		62AD6DF6F8596E7B5FE95326 /* AVl-T Connect.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = "AVl-T Connect.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		694AE73178ACA263D240FF6A /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		6D292ACF407F5AACA54A1F43 /* ProjectListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectListViewModel.swift; sourceTree = "<group>"; };
+		75CC00567E0FAA7FEB75DDD7 /* Catalogs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Catalogs.swift; sourceTree = "<group>"; };
+		7B10B62390252D9542C995FA /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		7F01E9DCBEECF2D2F5C8C088 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		8110B0A740CB73F4BC55D593 /* LocalImageStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalImageStore.swift; sourceTree = "<group>"; };
+		81C5568D12DD8B0B7670C25C /* ShowcaseBrowserModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShowcaseBrowserModel.swift; sourceTree = "<group>"; };
+		8453245738F3211EA253F67B /* VisualizerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VisualizerViewModel.swift; sourceTree = "<group>"; };
+		8BFF3905AD774BAB06A95DD7 /* ColorAdvisorSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorAdvisorSheet.swift; sourceTree = "<group>"; };
+		8ECA889656BA4DC975F78FD1 /* ExportService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExportService.swift; sourceTree = "<group>"; };
+		91E64171CA46182C178560FF /* SettingsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsViewModel.swift; sourceTree = "<group>"; };
+		93EBE81492F761C5CE0C4882 /* ProjectSummaryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectSummaryView.swift; sourceTree = "<group>"; };
+		9625EDC13A59A5232E325E6F /* Project.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Project.swift; sourceTree = "<group>"; };
+		98A07BAE31C067FF9571D49D /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		9A2750F4CDFF0765612A81E8 /* WallVisualizerService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WallVisualizerService.swift; sourceTree = "<group>"; };
+		9DBCBD1E47ABF8473F0FB606 /* QuickEstimateDraftTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickEstimateDraftTests.swift; sourceTree = "<group>"; };
+		A32F0550F50D8FB21AC2F334 /* LaunchViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchViews.swift; sourceTree = "<group>"; };
+		A573FCFB53C72B9270063EF6 /* LaunchGateModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchGateModel.swift; sourceTree = "<group>"; };
+		ABA2D20C970B8C48DF1396EA /* AVl-T ConnectTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = "AVl-T ConnectTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		ADDAB94FD2130AE7B2629367 /* QuickEstimateUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickEstimateUITests.swift; sourceTree = "<group>"; };
+		AE6902D6B0BB13572A342C20 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		AF84FACDA5C67E2849A5576A /* AVlTConnectApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AVlTConnectApp.swift; sourceTree = "<group>"; };
+		B75670ED42B24A450EE65506 /* ColorAdvisorViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorAdvisorViewModel.swift; sourceTree = "<group>"; };
+		BC899783122304CEE5C23A3C /* AppPreferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppPreferences.swift; sourceTree = "<group>"; };
+		BD6AFEA8518ADFE8B55BB7DE /* AppDependencies.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDependencies.swift; sourceTree = "<group>"; };
+		BDD604641665513393439E18 /* ProjectDetailViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectDetailViewModel.swift; sourceTree = "<group>"; };
+		C287B176B7CCE5B28D40F7B9 /* DemoMode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoMode.swift; sourceTree = "<group>"; };
+		CD188B6A61A4059A23EE75E5 /* PaintCalculatorEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaintCalculatorEngine.swift; sourceTree = "<group>"; };
+		CF75AE615E0F6014F78FB5B7 /* Wall.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Wall.swift; sourceTree = "<group>"; };
+		D17A1DFDF95BA963C63E8A30 /* AuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthService.swift; sourceTree = "<group>"; };
+		D37631DAA528979CE39288FE /* DesignSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignSystem.swift; sourceTree = "<group>"; };
+		D91C0EA34B8817D8D48024E6 /* RoomDetailViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoomDetailViewModel.swift; sourceTree = "<group>"; };
+		DCE5EAD70E1F1E70112CC920 /* ColorAdvice.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorAdvice.swift; sourceTree = "<group>"; };
+		DFCE3658FB84B0FD3C918552 /* AVlTConnectFlowUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AVlTConnectFlowUITests.swift; sourceTree = "<group>"; };
+		E2480C47C60CFF42EE549EED /* Units.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Units.swift; sourceTree = "<group>"; };
+		E36D7B2950E62B7CB6698DE1 /* ResetTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResetTests.swift; sourceTree = "<group>"; };
+		E5E7481012A201A3E8E19BD1 /* ColorMath.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorMath.swift; sourceTree = "<group>"; };
+		EB97492FD8030A9B87DC36BA /* WallVisualizerServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WallVisualizerServiceTests.swift; sourceTree = "<group>"; };
+		EC36C8AA86FBD33C2438C802 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		FEF4108A7F6B35B72081701D /* RoomScanService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoomScanService.swift; sourceTree = "<group>"; };
+		FF02637E73872D8B8AAEA88B /* ColorAdvisor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorAdvisor.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		7CB24F0E96B8E5461E28D6A7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				270F216407DCED4C2F37D926 /* FirebaseAuth in Frameworks */,
+				9E2E47FAD33EB7EAD77710EB /* FirebaseDatabase in Frameworks */,
+				22D89E554B9D4A80DE49AD2A /* FirebaseRemoteConfig in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		015CA34F824E0BD04BC6B33A /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				8BFF3905AD774BAB06A95DD7 /* ColorAdvisorSheet.swift */,
+				61BF55612D96F4EE8511F3FD /* ColorPickerSheet.swift */,
+				3183D3CE43D9B0D90D13622A /* ColorsView.swift */,
+				36148E17811CFB123E2CD287 /* DeductionSheetView.swift */,
+				344900CA0884CCDF239A9F35 /* EstimateBreakdownView.swift */,
+				A32F0550F50D8FB21AC2F334 /* LaunchViews.swift */,
+				2DCA78E8076EAAF5BCE9679B /* ProjectDetailView.swift */,
+				4A08411512C6034B0DC300E4 /* ProjectListView.swift */,
+				93EBE81492F761C5CE0C4882 /* ProjectSummaryView.swift */,
+				4EFB754DE62AA9D9E3D64CFF /* RoomEditorView.swift */,
+				53E6F010B1BB641EBA96FBFC /* RoomScanView.swift */,
+				2F02237EFC97D92DBF6E0BDF /* RoomVisualizerView.swift */,
+				AE6902D6B0BB13572A342C20 /* RootView.swift */,
+				694AE73178ACA263D240FF6A /* SettingsView.swift */,
+				261177E8BD87D0B66E537AEE /* ShowcaseView.swift */,
+				629AA378758813F51D1FD957 /* Components */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		404EB2BF1C32856DFDF0D6A9 /* AVl-T ConnectTests */ = {
+			isa = PBXGroup;
+			children = (
+				117091621D20585467C4D402 /* ColorAdvisorTests.swift */,
+				2D7CCA92EA53E61FF96B9CD6 /* ExportServiceTests.swift */,
+				5D69E79AE687D903E0C77E24 /* GuidedFlowViewModelTests.swift */,
+				38E847755F8FEF6AE203F4D9 /* PaintCalculatorEngineTests.swift */,
+				9DBCBD1E47ABF8473F0FB606 /* QuickEstimateDraftTests.swift */,
+				E36D7B2950E62B7CB6698DE1 /* ResetTests.swift */,
+				61875FF7E4EFC6E596B31A20 /* ShowcaseTests.swift */,
+				EB97492FD8030A9B87DC36BA /* WallVisualizerServiceTests.swift */,
+			);
+			path = "AVl-T ConnectTests";
+			sourceTree = "<group>";
+		};
+		41793A39E3AB894B6C1B30C3 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				62AD6DF6F8596E7B5FE95326 /* AVl-T Connect.app */,
+				ABA2D20C970B8C48DF1396EA /* AVl-T ConnectTests.xctest */,
+				33DA88F1F02051EB6392152A /* AVl-T ConnectUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		452585AA1E3DD01100C97707 /* AVl-T ConnectUITests */ = {
+			isa = PBXGroup;
+			children = (
+				DFCE3658FB84B0FD3C918552 /* AVlTConnectFlowUITests.swift */,
+				5505B47AEC84C0079FEE1A6C /* AVlTConnectScreenshotTests.swift */,
+				ADDAB94FD2130AE7B2629367 /* QuickEstimateUITests.swift */,
+				435DCA4A7BA9290ECC382158 /* ShowcaseUITests.swift */,
+			);
+			path = "AVl-T ConnectUITests";
+			sourceTree = "<group>";
+		};
+		5493095438DF7738442B683F /* AVl-T Connect */ = {
+			isa = PBXGroup;
+			children = (
+				EC36C8AA86FBD33C2438C802 /* Info.plist */,
+				8EC56629EBB0D4E043F7989B /* App */,
+				9B303237658F90CE607CEC28 /* Models */,
+				7CB1D07BD41CA0EA9731FD24 /* Resources */,
+				F6F0A1B6A8DEC9101B124EA5 /* Services */,
+				E453305514E2F0972B83A2C9 /* ViewModels */,
+				015CA34F824E0BD04BC6B33A /* Views */,
+			);
+			path = "AVl-T Connect";
+			sourceTree = "<group>";
+		};
+		629AA378758813F51D1FD957 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				7B10B62390252D9542C995FA /* Components.swift */,
+				D37631DAA528979CE39288FE /* DesignSystem.swift */,
+				5053CBB0D0286794A7D4A385 /* WallScene.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		7CB1D07BD41CA0EA9731FD24 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				7F01E9DCBEECF2D2F5C8C088 /* Assets.xcassets */,
+				98A07BAE31C067FF9571D49D /* GoogleService-Info.plist */,
+				264A2F7881E5F9B0ECE3761D /* Localizable.xcstrings */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		8EC56629EBB0D4E043F7989B /* App */ = {
+			isa = PBXGroup;
+			children = (
+				BD6AFEA8518ADFE8B55BB7DE /* AppDependencies.swift */,
+				AF84FACDA5C67E2849A5576A /* AVlTConnectApp.swift */,
+				C287B176B7CCE5B28D40F7B9 /* DemoMode.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		9B303237658F90CE607CEC28 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				DCE5EAD70E1F1E70112CC920 /* ColorAdvice.swift */,
+				598E1B4D566CDE66C99BC8BA /* Opening.swift */,
+				5771F4EEA483A861E50E32CD /* PaintEstimateResult.swift */,
+				9625EDC13A59A5232E325E6F /* Project.swift */,
+				41C617BAC3AB9C0292F5C436 /* Room.swift */,
+				04C0427F4C3788211250D48B /* Showcase.swift */,
+				E2480C47C60CFF42EE549EED /* Units.swift */,
+				CF75AE615E0F6014F78FB5B7 /* Wall.swift */,
+				36433A383DCC96ED0F36F1A2 /* WallVisualization.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		E453305514E2F0972B83A2C9 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				B75670ED42B24A450EE65506 /* ColorAdvisorViewModel.swift */,
+				5545C2B94C24198B9DAB1C16 /* EstimateSummaryViewModel.swift */,
+				A573FCFB53C72B9270063EF6 /* LaunchGateModel.swift */,
+				BDD604641665513393439E18 /* ProjectDetailViewModel.swift */,
+				6D292ACF407F5AACA54A1F43 /* ProjectListViewModel.swift */,
+				D91C0EA34B8817D8D48024E6 /* RoomDetailViewModel.swift */,
+				91E64171CA46182C178560FF /* SettingsViewModel.swift */,
+				81C5568D12DD8B0B7670C25C /* ShowcaseBrowserModel.swift */,
+				8453245738F3211EA253F67B /* VisualizerViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		F6F0A1B6A8DEC9101B124EA5 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				BC899783122304CEE5C23A3C /* AppPreferences.swift */,
+				D17A1DFDF95BA963C63E8A30 /* AuthService.swift */,
+				75CC00567E0FAA7FEB75DDD7 /* Catalogs.swift */,
+				FF02637E73872D8B8AAEA88B /* ColorAdvisor.swift */,
+				E5E7481012A201A3E8E19BD1 /* ColorMath.swift */,
+				577AD0CDF9961B0680373894 /* DisplayFormat.swift */,
+				8ECA889656BA4DC975F78FD1 /* ExportService.swift */,
+				8110B0A740CB73F4BC55D593 /* LocalImageStore.swift */,
+				CD188B6A61A4059A23EE75E5 /* PaintCalculatorEngine.swift */,
+				3659A01FF5C006E1F675867B /* ProjectRepository.swift */,
+				03F7666A16D6C8F3BC80C44A /* ProjectStore.swift */,
+				FEF4108A7F6B35B72081701D /* RoomScanService.swift */,
+				3F77FAF7DC9E57A40458C80A /* ShowcaseLookup.swift */,
+				9A2750F4CDFF0765612A81E8 /* WallVisualizerService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		FA49C50629495371CC08A43E = {
+			isa = PBXGroup;
+			children = (
+				5493095438DF7738442B683F /* AVl-T Connect */,
+				404EB2BF1C32856DFDF0D6A9 /* AVl-T ConnectTests */,
+				452585AA1E3DD01100C97707 /* AVl-T ConnectUITests */,
+				41793A39E3AB894B6C1B30C3 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		078BB9FAB8DC2BE1C91AE349 /* AVl-T ConnectUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 396B8B15A3D3E017CD5F31C6 /* Build configuration list for PBXNativeTarget "AVl-T ConnectUITests" */;
+			buildPhases = (
+				2883FB6CB51685223A40BF3F /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C359F423B23ECF5DAD214130 /* PBXTargetDependency */,
+			);
+			name = "AVl-T ConnectUITests";
+			packageProductDependencies = (
+			);
+			productName = "AVl-T ConnectUITests";
+			productReference = 33DA88F1F02051EB6392152A /* AVl-T ConnectUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		833F1B2626667EB198A1D2E4 /* AVl-T Connect */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 497CC063998E41C0CDBF5FEE /* Build configuration list for PBXNativeTarget "AVl-T Connect" */;
+			buildPhases = (
+				858240735A12A1FFC0B62CFE /* Sources */,
+				D98A617D5853E11E094718FB /* Resources */,
+				7CB24F0E96B8E5461E28D6A7 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "AVl-T Connect";
+			packageProductDependencies = (
+				4DA57DA6C5E9CBEE313F850B /* FirebaseAuth */,
+				55F0775D66ACCAFD64F34E10 /* FirebaseDatabase */,
+				FB49DB434458AFD0BC15A680 /* FirebaseRemoteConfig */,
+			);
+			productName = "AVl-T Connect";
+			productReference = 62AD6DF6F8596E7B5FE95326 /* AVl-T Connect.app */;
+			productType = "com.apple.product-type.application";
+		};
+		FDCFBB71672C874D6FAD1557 /* AVl-T ConnectTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 99FB3006B900A0EF217ECDC3 /* Build configuration list for PBXNativeTarget "AVl-T ConnectTests" */;
+			buildPhases = (
+				745FEBAEE5EBCCA5F4976A5E /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4C4F85428F66BCD20DDC3A05 /* PBXTargetDependency */,
+			);
+			name = "AVl-T ConnectTests";
+			packageProductDependencies = (
+			);
+			productName = "AVl-T ConnectTests";
+			productReference = ABA2D20C970B8C48DF1396EA /* AVl-T ConnectTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		FBC8CAE27B3A78E7B240E3CD /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					078BB9FAB8DC2BE1C91AE349 = {
+						TestTargetID = 833F1B2626667EB198A1D2E4;
+					};
+					833F1B2626667EB198A1D2E4 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = D341C3B593F2919CC980A81E /* Build configuration list for PBXProject "AVl-T Connect" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+				es,
+				hi,
+			);
+			mainGroup = FA49C50629495371CC08A43E;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				B8BBE907875EFEEDD9EC3D25 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 41793A39E3AB894B6C1B30C3 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				833F1B2626667EB198A1D2E4 /* AVl-T Connect */,
+				FDCFBB71672C874D6FAD1557 /* AVl-T ConnectTests */,
+				078BB9FAB8DC2BE1C91AE349 /* AVl-T ConnectUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D98A617D5853E11E094718FB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E331518E0CEE3B23DDF67084 /* Assets.xcassets in Resources */,
+				28CF3428A6BBF60486F396F5 /* GoogleService-Info.plist in Resources */,
+				EFA404E45FE61F47164D6C6D /* Localizable.xcstrings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2883FB6CB51685223A40BF3F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				581FEAC941179280D77EFF06 /* AVlTConnectFlowUITests.swift in Sources */,
+				7D2AAECB47D485E554D03A60 /* AVlTConnectScreenshotTests.swift in Sources */,
+				428D528900121687E946D337 /* QuickEstimateUITests.swift in Sources */,
+				CB4896FDEF754F4F16F2A699 /* ShowcaseUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		745FEBAEE5EBCCA5F4976A5E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8D111735275F5ACF7173EA12 /* ColorAdvisorTests.swift in Sources */,
+				830E66B03CAA81526DEAAABA /* ExportServiceTests.swift in Sources */,
+				0F146E692B4C578A7B373832 /* GuidedFlowViewModelTests.swift in Sources */,
+				682700419E84CA7DDF621F6A /* PaintCalculatorEngineTests.swift in Sources */,
+				1A872A47EF75D002218B945D /* QuickEstimateDraftTests.swift in Sources */,
+				FA6420B715959BF606C01A9E /* ResetTests.swift in Sources */,
+				54939DE9AE9B2061A9F30511 /* ShowcaseTests.swift in Sources */,
+				44F93F3B609123ED29767C1A /* WallVisualizerServiceTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		858240735A12A1FFC0B62CFE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2ACE3D65412103482F3B2F45 /* AVlTConnectApp.swift in Sources */,
+				4C2EAE73E81F925587CB9BD6 /* AppDependencies.swift in Sources */,
+				D202116A864593A34DC14B08 /* AppPreferences.swift in Sources */,
+				6D39B15249D796418679BDAE /* AuthService.swift in Sources */,
+				9D8C0107DC363D7FD8E2C438 /* Catalogs.swift in Sources */,
+				ED60CD7FC1A0702D7516B9C8 /* ColorAdvice.swift in Sources */,
+				2AF69E863390D7CB282CC800 /* ColorAdvisor.swift in Sources */,
+				50F51289A3E7B5CC7A0BA205 /* ColorAdvisorSheet.swift in Sources */,
+				B7D60230DCD9DDC035E3196E /* ColorAdvisorViewModel.swift in Sources */,
+				D8482D53CC23563E7A077676 /* ColorMath.swift in Sources */,
+				5A3D8FFC8DA9BA1C7BF00FE9 /* ColorPickerSheet.swift in Sources */,
+				2818B317380D454685EDCB28 /* ColorsView.swift in Sources */,
+				3A1C830E7A786BE6A031AE00 /* Components.swift in Sources */,
+				8BE5F66E93E839CEC53EC934 /* DeductionSheetView.swift in Sources */,
+				7811239D2EB65DA305FDDA30 /* DemoMode.swift in Sources */,
+				13D2DAD3862FE17702282762 /* DesignSystem.swift in Sources */,
+				E25F3349BF4D6EE82696395A /* DisplayFormat.swift in Sources */,
+				127753D8A08B875B014D04E0 /* EstimateBreakdownView.swift in Sources */,
+				E0377E3D1641AD1972325966 /* EstimateSummaryViewModel.swift in Sources */,
+				915DC3D503C3334572C1F95E /* ExportService.swift in Sources */,
+				5BEA3FAE15153B3D96D9D360 /* LaunchGateModel.swift in Sources */,
+				1D780943B215BA9795BAE801 /* LaunchViews.swift in Sources */,
+				BB86C8B8379B4A3549DE49C7 /* LocalImageStore.swift in Sources */,
+				2593673D9BE2D116E6AA4035 /* Opening.swift in Sources */,
+				C9AF9270910BB11CD74EE08E /* PaintCalculatorEngine.swift in Sources */,
+				E9057149E03C3F3168C0D05D /* PaintEstimateResult.swift in Sources */,
+				CD5DB6E718B04A37F445C897 /* Project.swift in Sources */,
+				418204E3B53593527411F50A /* ProjectDetailView.swift in Sources */,
+				1D25572A0D7A6708FEDC1BCC /* ProjectDetailViewModel.swift in Sources */,
+				F92837E2EDAEAA873B89951B /* ProjectListView.swift in Sources */,
+				22593C46C865117AE858394A /* ProjectListViewModel.swift in Sources */,
+				E15CAABDCB3F72E994717F23 /* ProjectRepository.swift in Sources */,
+				24577A2F4A4E4CD8F25311F9 /* ProjectStore.swift in Sources */,
+				46F1E7E0C77AEA610C556D36 /* ProjectSummaryView.swift in Sources */,
+				1A6C2FC896D28FB3F86C3171 /* Room.swift in Sources */,
+				094B4F6AE1352C16B2B40012 /* RoomDetailViewModel.swift in Sources */,
+				1DC426A0B71903B03883ED00 /* RoomEditorView.swift in Sources */,
+				B7FDAE92592BA6BB3DC47269 /* RoomScanService.swift in Sources */,
+				49FB8AE29113BC6103DE77A1 /* RoomScanView.swift in Sources */,
+				323B68F40DF03401D89F2B07 /* RoomVisualizerView.swift in Sources */,
+				BFB7130C97E4FB4E8D001A00 /* RootView.swift in Sources */,
+				097570C67C330070FDD586ED /* SettingsView.swift in Sources */,
+				66F115BEDE6283D12F2A8D2A /* SettingsViewModel.swift in Sources */,
+				11ACFA678DEDFB8E012192CC /* Showcase.swift in Sources */,
+				6FA5C89418DB085EE868E2CA /* ShowcaseBrowserModel.swift in Sources */,
+				28711D6C9C937B9941965F68 /* ShowcaseLookup.swift in Sources */,
+				FF14DAF6B9B57D6E7ECD3BB8 /* ShowcaseView.swift in Sources */,
+				6A6422DFE1582EBCAA766D65 /* Units.swift in Sources */,
+				87EBBAB826915E0D5C4EB685 /* VisualizerViewModel.swift in Sources */,
+				578C8DB768774761F339785F /* Wall.swift in Sources */,
+				B40DFB09387587378B497199 /* WallScene.swift in Sources */,
+				CDC5F4DE262BD6EE4578D665 /* WallVisualization.swift in Sources */,
+				204C29FFDD066A304BC923A2 /* WallVisualizerService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		4C4F85428F66BCD20DDC3A05 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 833F1B2626667EB198A1D2E4 /* AVl-T Connect */;
+			targetProxy = 6E602B220CB667D9BF5588F0 /* PBXContainerItemProxy */;
+		};
+		C359F423B23ECF5DAD214130 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 833F1B2626667EB198A1D2E4 /* AVl-T Connect */;
+			targetProxy = 54FC8F9A541DB8E4A288F4C4 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0B071CB909D855391F497287 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.buihuuminh.avitconnect.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "AVl-T Connect";
+			};
+			name = Release;
+		};
+		1313E48F93C2F22588E8A64A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.buihuuminh.avitconnect.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "AVl-T Connect";
+			};
+			name = Debug;
+		};
+		1363F07E1C7BACF9F88941FA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "AVl-T Connect/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "AVl-T Connect";
+				INFOPLIST_KEY_NSCameraUsageDescription = "AVl-T Connect uses the camera to photograph your room for color previews and to scan wall dimensions with LiDAR.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "AVl-T Connect lets you pick a room photo to preview paint colors. Photos stay on your device.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIStatusBarHidden = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.buihuuminh.avitconnect;
+				PRODUCT_MODULE_NAME = AVlTConnect;
+				PRODUCT_NAME = "AVl-T Connect";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		4B2A58E6C639B4089EFFB9B6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		71217B0A3207BF0D2BC0157E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		7F3FA506AFCD4D0C943490F6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.buihuuminh.avitconnect.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AVl-T Connect.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/AVl-T Connect";
+			};
+			name = Release;
+		};
+		B314A7EDA27258BADCAD4449 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "AVl-T Connect/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "AVl-T Connect";
+				INFOPLIST_KEY_NSCameraUsageDescription = "AVl-T Connect uses the camera to photograph your room for color previews and to scan wall dimensions with LiDAR.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "AVl-T Connect lets you pick a room photo to preview paint colors. Photos stay on your device.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIStatusBarHidden = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.buihuuminh.avitconnect;
+				PRODUCT_MODULE_NAME = AVlTConnect;
+				PRODUCT_NAME = "AVl-T Connect";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F2B4E2FDECACBB151A931DE8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.buihuuminh.avitconnect.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AVl-T Connect.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/AVl-T Connect";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		396B8B15A3D3E017CD5F31C6 /* Build configuration list for PBXNativeTarget "AVl-T ConnectUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1313E48F93C2F22588E8A64A /* Debug */,
+				0B071CB909D855391F497287 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		497CC063998E41C0CDBF5FEE /* Build configuration list for PBXNativeTarget "AVl-T Connect" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1363F07E1C7BACF9F88941FA /* Debug */,
+				B314A7EDA27258BADCAD4449 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		99FB3006B900A0EF217ECDC3 /* Build configuration list for PBXNativeTarget "AVl-T ConnectTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F2B4E2FDECACBB151A931DE8 /* Debug */,
+				7F3FA506AFCD4D0C943490F6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D341C3B593F2919CC980A81E /* Build configuration list for PBXProject "AVl-T Connect" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				71217B0A3207BF0D2BC0157E /* Debug */,
+				4B2A58E6C639B4089EFFB9B6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		B8BBE907875EFEEDD9EC3D25 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		4DA57DA6C5E9CBEE313F850B /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B8BBE907875EFEEDD9EC3D25 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		55F0775D66ACCAFD64F34E10 /* FirebaseDatabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B8BBE907875EFEEDD9EC3D25 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseDatabase;
+		};
+		FB49DB434458AFD0BC15A680 /* FirebaseRemoteConfig */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B8BBE907875EFEEDD9EC3D25 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseRemoteConfig;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = FBC8CAE27B3A78E7B240E3CD /* Project object */;
+}

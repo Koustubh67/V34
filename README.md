@@ -1,6 +1,6 @@
-# PaintPlan – Wall Paint Estimator (iOS)
+# AVl-T Connect – Wall Paint Estimator (iOS)
 
-Native SwiftUI app (iOS 17+, strict MVVM) built from `paintplan_wall_paint_estimator_prd.md`.
+Native SwiftUI app (iOS 17+, strict MVVM) built from `AVl-T Connect wall paint estimator PRD.md`.
 Visualize paint colors on a photo of your own wall, then get net area, coats, retail can
 combinations and costs. No login: Firebase Anonymous Auth + Realtime Database with offline persistence.
 
@@ -10,20 +10,20 @@ combinations and costs. No login: Firebase Anonymous Auth + Realtime Database wi
 ## Run
 
 ```sh
-xcodegen generate          # project.yml is the source of truth for PaintPlan.xcodeproj
-open PaintPlan.xcodeproj   # scheme: PaintPlan
+xcodegen generate              # project.yml is the source of truth for "AVl-T Connect.xcodeproj"
+open "AVl-T Connect.xcodeproj"  # scheme: "AVl-T Connect"
 ```
 
 Requirements: Xcode 16.4+, iOS 17+. Firebase iOS SDK is pinned to 12.x (13.x needs Xcode 26).
-Bundle ID is `com.test.build` to match `PaintPlan/Resources/GoogleService-Info.plist`; register a
-real bundle ID in Firebase and replace the plist before shipping.
+Bundle ID is `com.buihuuminh.avitconnect`, matching the iOS app registered in the production Firebase
+project `avl-t-connect` (`AVl-T Connect/Resources/GoogleService-Info.plist`). Keep them in sync if either changes.
 
 ## Firebase
 
 - `firebase/database.rules.json` – each anonymous user can read/write only `users/{uid}`;
-  `appConfig` is read-only. Deploy: `firebase deploy --only database --project paintplan-3ad98`
+  `appConfig` is read-only. Deploy: `firebase deploy --only database --project avl-t-connect`
 - `firebase/appConfig.seed.json` – market-average price tiers per currency. Seed:
-  `firebase database:set /appConfig firebase/appConfig.seed.json --project paintplan-3ad98`
+  `firebase database:set /appConfig firebase/appConfig.seed.json --project avl-t-connect`
   (the app falls back to the same presets bundled in `Catalogs.swift`).
 - Anonymous sign-in must be enabled under Authentication → Sign-in method.
 
@@ -43,7 +43,7 @@ onboarding on a first run → the app. Code: `LaunchGateModel` (sequence and tim
 Every launch fetches the latest values, so switching on or off applies the next time the app is opened
 (offline, the last fetched values apply).
 
-- Deploy the rules once so the app can read `/showcase`: `firebase deploy --only database --project paintplan-3ad98`.
+- Deploy the rules once so the app can read `/showcase`: `firebase deploy --only database --project avl-t-connect`.
 - The page loads under the splash. If Firebase doesn't answer within 6 s, or the page can't load (offline, unknown
   host, 404/410, 5xx), the app just opens. A page still loading at 9 s shows with its own spinner.
 - Links on the same site (and subdomains) stay in the page; tapped links to other sites, `mailto:`, `tel:` and
@@ -61,8 +61,8 @@ See `worker/README.md` to deploy.
 ## Layout
 
 ```
-PaintPlan/
-  App/         PaintPlanApp (Firebase bootstrap), AppDependencies (composition root)
+AVl-T Connect/
+  App/         AVlTConnectApp (Firebase bootstrap), AppDependencies (composition root)
   Models/      Pure Codable structs: Project, Room, Wall, Opening, WallVisualization, PaintEstimateResult
   Services/    PaintCalculatorEngine (area, coat advisor, can bin-packing), WallVisualizerService
                (CoreImage/Vision tap-to-paint), ProjectRepository (RTDB), AuthService, ProjectStore,
@@ -92,22 +92,22 @@ Add `-demoRoute project|room|newroom` and/or `-demoSheet new|summary|breakdown|c
 to open a specific screen. To capture every screen:
 
 ```sh
-TEST_RUNNER_PAINTPLAN_UI_SCREENSHOTS=/tmp/shots xcodebuild test -project PaintPlan.xcodeproj \
-  -scheme PaintPlan -destination 'platform=iOS Simulator,name=iPhone 16 Pro' \
-  -only-testing:PaintPlanUITests/PaintPlanScreenshotTests
+TEST_RUNNER_AVLTCONNECT_UI_SCREENSHOTS=/tmp/shots xcodebuild test -project "AVl-T Connect.xcodeproj" \
+  -scheme "AVl-T Connect" -destination 'platform=iOS Simulator,name=iPhone 16 Pro' \
+  -only-testing:"AVl-T ConnectUITests/AVlTConnectScreenshotTests"
 ```
 
 ## Tests
 
 ```sh
-xcodebuild test -project PaintPlan.xcodeproj -scheme PaintPlan \
+xcodebuild test -project "AVl-T Connect.xcodeproj" -scheme "AVl-T Connect" \
   -destination 'platform=iOS Simulator,name=iPhone 16'
 ```
 
-- `PaintPlanTests` – calculator math, can optimizer, coat advisor, RTDB decoding, wall visualizer
+- `AVl-T ConnectTests` – calculator math, can optimizer, coat advisor, RTDB decoding, wall visualizer
   (synthetic photo), PDF export, and the guided flow (room size → walls, door/window counters,
   reopening a room without rewriting it, creating a project straight into its room).
-- `PaintPlanUITests` – full journey against live Firebase (creates then deletes a "UI Test Bedroom"
-  project). Set `TEST_RUNNER_PAINTPLAN_UI_SCREENSHOTS=/some/folder` to save a screenshot per step.
-  `PaintPlanScreenshotTests` only runs when that variable is set. `ShowcaseUITests` checks splash →
+- `AVl-T ConnectUITests` – full journey against live Firebase (creates then deletes a "UI Test Bedroom"
+  project). Set `TEST_RUNNER_AVLTCONNECT_UI_SCREENSHOTS=/some/folder` to save a screenshot per step.
+  `AVlTConnectScreenshotTests` only runs when that variable is set. `ShowcaseUITests` checks splash →
   company page → Continue, and an unreachable page going straight to the app (loads example.com, needs internet).

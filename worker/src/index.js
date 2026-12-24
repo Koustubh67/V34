@@ -1,4 +1,4 @@
-// PaintPlan color advisor: a thin, locked-down proxy between the app and Gemini.
+// AVl-T Connect color advisor: a thin, locked-down proxy between the app and Gemini.
 // - The Gemini key exists only as the encrypted Worker secret GEMINI_API_KEY.
 // - Callers must present a valid Firebase ID token for this project (the app signs in anonymously).
 // - The prompt is built here from a small whitelist of fields, so the endpoint can't be used as a general AI proxy.

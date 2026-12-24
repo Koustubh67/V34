@@ -1,11 +1,11 @@
-name = "paintplan-advisor"
+name = "avl-t-connect-advisor"
 main = "src/index.js"
 compatibility_date = "2025-01-01"
 workers_dev = true
 
 [vars]
 # Only Firebase ID tokens issued for this project are accepted.
-FIREBASE_PROJECT_ID = "paintplan-3ad98"
+FIREBASE_PROJECT_ID = "avl-t-connect"
 
 # Per-user daily limit. Create the namespace with:  npx wrangler kv namespace create RATE_KV
 # then uncomment and paste the id it prints.
