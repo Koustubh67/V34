@@ -1,10 +1,10 @@
 # AVl-T Connect – Wall Paint Estimator (iOS)
 
-Native SwiftUI app (iOS 17+, strict MVVM) built from `AVl-T Connect wall paint estimator PRD.md`.
+Native SwiftUI app (iOS 17+, strict MVVM).
 Visualize paint colors on a photo of your own wall, then get net area, coats, retail can
 combinations and costs. No login: Firebase Anonymous Auth + Realtime Database with offline persistence.
 
-> **Deviation from the PRD:** uses **Firebase Realtime Database** instead of Firestore (the
+> **Database:** uses **Firebase Realtime Database** instead of Firestore (the
 > project was provisioned with RTDB). Same data tree: `users/{uid}/projects/{id}/rooms/{id}`.
 
 ## Run
@@ -59,7 +59,17 @@ Every launch fetches the latest values, so switching on or off applies the next 
 The Colors tab has "Get color ideas". It calls a Cloudflare Worker (`worker/`) that holds the Gemini key as a secret,
 so **no key is ever in the app**. Only the user's form answers are sent (never photos), authenticated with their
 anonymous Firebase ID token. If the Worker is not deployed or unreachable, built-in offline ideas are shown.
-See `worker/README.md` to deploy.
+Deploy:
+
+```sh
+cd worker && npm install && npx wrangler login
+npx wrangler kv namespace create RATE_KV    # optional 30/day per-user limit: paste the id into wrangler.toml
+npx wrangler secret put GEMINI_API_KEY      # prompted, not echoed; run again to rotate the key (no app update)
+npx wrangler deploy
+npm test                                    # offline checks; GEMINI_API_KEY=... npm test adds one live call
+```
+
+Put the printed `…workers.dev/suggest` URL in `AdvisorConfig.endpoint` (`Services/ColorAdvisor.swift`).
 
 ## Layout
 
@@ -104,7 +114,7 @@ TEST_RUNNER_AVLTCONNECT_UI_SCREENSHOTS=/tmp/shots xcodebuild test -project "AVl-
 
 ## Release kit
 
-`release-kit-tools/README.md` is the full guide. In short: `StoreShotsUITests` captures the App Store shots
+`StoreShotsUITests` captures the App Store shots
 (dark mode, demo data) into `docs/app-store/raw/` on an iPhone 16 Pro / iPhone 17 simulator (1206×2622);
 `scripts/make-store-screenshots.swift` frames them with the captions in `docs/app-store/captions.json` into
 `asc/screenshots/`; `python3 release-kit-tools/release_kit.py .` then builds `AVl-T-Connect-Release-Kit/`
