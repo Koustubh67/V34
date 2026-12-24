@@ -43,7 +43,7 @@ final class ProjectListViewModel {
         return "\(roomText) · \(DisplayFormat.date(project.updatedAt))"
     }
 
-    /// e.g. "₹12,400" or "7.5 L" when no prices are set.
+    /// e.g. "$1,240" or "7.5 L" when no prices are set.
     func totalText(for project: Project) -> String? {
         guard !project.rooms.isEmpty else { return nil }
         let summary = engine.summary(for: project)

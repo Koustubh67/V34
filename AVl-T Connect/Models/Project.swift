@@ -1,6 +1,6 @@
 import Foundation
 
-/// A master painting project (e.g. "3BHK Apartment Repaint") containing rooms.
+/// A master painting project (e.g. "Whole House Repaint") containing rooms.
 struct Project: Identifiable, Codable, Equatable, Hashable, Sendable {
     var id: String
     var name: String

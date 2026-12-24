@@ -62,7 +62,7 @@ enum DatabaseCoding {
 /// immediately and sync when the device is back online.
 final class RealtimeDatabaseRepository: ProjectRepositoryProtocol {
     private let database: Database
-    private let log = Logger(subsystem: "com.buihuuminh.avitconnect", category: "Database")
+    private let log = Logger(subsystem: Bundle.main.bundleIdentifier ?? "AVlTConnect", category: "Database")
 
     init(database: Database = Database.database()) {
         self.database = database

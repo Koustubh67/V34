@@ -4,15 +4,17 @@ import Foundation
 /// Debug-only sample data for design review and screenshots. Never compiled into release builds.
 ///
 /// Launch arguments:
-/// - `-demo` (sample projects) or `-demo empty` (first-launch state). Uses in-memory storage, no Firebase.
+/// - `-demo` or `-demoData` (sample projects), `-demo empty` (no projects). Uses in-memory storage, no Firebase.
+/// - `-resetData`: a fresh install, kept in memory: no projects, and the splash and introduction show again.
 /// - `-demoRoute project | room | newroom` opens that screen.
-/// - `-demoSheet new | summary | breakdown | colors | visualizer | advanced | opening` opens a sheet.
+/// - `-demoSheet new | summary | breakdown | colors | visualizer | advanced | opening | advisor` opens a sheet.
 @MainActor
 enum DemoMode {
     private static let arguments = ProcessInfo.processInfo.arguments
 
-    static var isActive: Bool { arguments.contains("-demo") }
-    static var startsEmpty: Bool { value(after: "-demo") == "empty" }
+    static var isActive: Bool { arguments.contains("-demo") || arguments.contains("-demoData") || isFreshStart }
+    static var isFreshStart: Bool { arguments.contains("-resetData") }
+    static var startsEmpty: Bool { value(after: "-demo") == "empty" || isFreshStart }
     static func opens(_ sheet: String) -> Bool { isActive && value(after: "-demoSheet") == sheet }
 
     private static var projectID: String?

@@ -1211,7 +1211,7 @@
         }
       }
     },
-    "Hall" : {
+    "Living Room" : {
       "extractionState" : "manual",
       "localizations" : {
         "es" : {

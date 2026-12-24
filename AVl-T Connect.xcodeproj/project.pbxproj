@@ -26,7 +26,6 @@
 		270F216407DCED4C2F37D926 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 4DA57DA6C5E9CBEE313F850B /* FirebaseAuth */; };
 		2818B317380D454685EDCB28 /* ColorsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3183D3CE43D9B0D90D13622A /* ColorsView.swift */; };
 		28711D6C9C937B9941965F68 /* ShowcaseLookup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F77FAF7DC9E57A40458C80A /* ShowcaseLookup.swift */; };
-		28CF3428A6BBF60486F396F5 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 98A07BAE31C067FF9571D49D /* GoogleService-Info.plist */; };
 		2ACE3D65412103482F3B2F45 /* AVlTConnectApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF84FACDA5C67E2849A5576A /* AVlTConnectApp.swift */; };
 		2AF69E863390D7CB282CC800 /* ColorAdvisor.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF02637E73872D8B8AAEA88B /* ColorAdvisor.swift */; };
 		323B68F40DF03401D89F2B07 /* RoomVisualizerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F02237EFC97D92DBF6E0BDF /* RoomVisualizerView.swift */; };
@@ -72,6 +71,7 @@
 		E15CAABDCB3F72E994717F23 /* ProjectRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3659A01FF5C006E1F675867B /* ProjectRepository.swift */; };
 		E25F3349BF4D6EE82696395A /* DisplayFormat.swift in Sources */ = {isa = PBXBuildFile; fileRef = 577AD0CDF9961B0680373894 /* DisplayFormat.swift */; };
 		E331518E0CEE3B23DDF67084 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7F01E9DCBEECF2D2F5C8C088 /* Assets.xcassets */; };
+		E799185D6E8E2B3BC94221FF /* StoreShotsUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AA3470C3BF89DB7D216F130 /* StoreShotsUITests.swift */; };
 		E9057149E03C3F3168C0D05D /* PaintEstimateResult.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5771F4EEA483A861E50E32CD /* PaintEstimateResult.swift */; };
 		ED60CD7FC1A0702D7516B9C8 /* ColorAdvice.swift in Sources */ = {isa = PBXBuildFile; fileRef = DCE5EAD70E1F1E70112CC920 /* ColorAdvice.swift */; };
 		EFA404E45FE61F47164D6C6D /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 264A2F7881E5F9B0ECE3761D /* Localizable.xcstrings */; };
@@ -103,6 +103,7 @@
 		117091621D20585467C4D402 /* ColorAdvisorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorAdvisorTests.swift; sourceTree = "<group>"; };
 		261177E8BD87D0B66E537AEE /* ShowcaseView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShowcaseView.swift; sourceTree = "<group>"; };
 		264A2F7881E5F9B0ECE3761D /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		2AA3470C3BF89DB7D216F130 /* StoreShotsUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoreShotsUITests.swift; sourceTree = "<group>"; };
 		2D7CCA92EA53E61FF96B9CD6 /* ExportServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExportServiceTests.swift; sourceTree = "<group>"; };
 		2DCA78E8076EAAF5BCE9679B /* ProjectDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectDetailView.swift; sourceTree = "<group>"; };
 		2F02237EFC97D92DBF6E0BDF /* RoomVisualizerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoomVisualizerView.swift; sourceTree = "<group>"; };
@@ -142,7 +143,6 @@
 		91E64171CA46182C178560FF /* SettingsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsViewModel.swift; sourceTree = "<group>"; };
 		93EBE81492F761C5CE0C4882 /* ProjectSummaryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectSummaryView.swift; sourceTree = "<group>"; };
 		9625EDC13A59A5232E325E6F /* Project.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Project.swift; sourceTree = "<group>"; };
-		98A07BAE31C067FF9571D49D /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
 		9A2750F4CDFF0765612A81E8 /* WallVisualizerService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WallVisualizerService.swift; sourceTree = "<group>"; };
 		9DBCBD1E47ABF8473F0FB606 /* QuickEstimateDraftTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickEstimateDraftTests.swift; sourceTree = "<group>"; };
 		A32F0550F50D8FB21AC2F334 /* LaunchViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchViews.swift; sourceTree = "<group>"; };
@@ -241,6 +241,7 @@
 				5505B47AEC84C0079FEE1A6C /* AVlTConnectScreenshotTests.swift */,
 				ADDAB94FD2130AE7B2629367 /* QuickEstimateUITests.swift */,
 				435DCA4A7BA9290ECC382158 /* ShowcaseUITests.swift */,
+				2AA3470C3BF89DB7D216F130 /* StoreShotsUITests.swift */,
 			);
 			path = "AVl-T ConnectUITests";
 			sourceTree = "<group>";
@@ -273,7 +274,6 @@
 			isa = PBXGroup;
 			children = (
 				7F01E9DCBEECF2D2F5C8C088 /* Assets.xcassets */,
-				98A07BAE31C067FF9571D49D /* GoogleService-Info.plist */,
 				264A2F7881E5F9B0ECE3761D /* Localizable.xcstrings */,
 			);
 			path = Resources;
@@ -380,6 +380,7 @@
 				858240735A12A1FFC0B62CFE /* Sources */,
 				D98A617D5853E11E094718FB /* Resources */,
 				7CB24F0E96B8E5461E28D6A7 /* Frameworks */,
+				50D896E282CBCDC82C4E5ADB /* Copy Firebase config for this configuration */,
 			);
 			buildRules = (
 			);
@@ -423,10 +424,14 @@
 				LastUpgradeCheck = 1600;
 				TargetAttributes = {
 					078BB9FAB8DC2BE1C91AE349 = {
+						ProvisioningStyle = Manual;
 						TestTargetID = 833F1B2626667EB198A1D2E4;
 					};
 					833F1B2626667EB198A1D2E4 = {
-						ProvisioningStyle = Automatic;
+						ProvisioningStyle = Manual;
+					};
+					FDCFBB71672C874D6FAD1557 = {
+						ProvisioningStyle = Manual;
 					};
 				};
 			};
@@ -462,12 +467,33 @@
 			buildActionMask = 2147483647;
 			files = (
 				E331518E0CEE3B23DDF67084 /* Assets.xcassets in Resources */,
-				28CF3428A6BBF60486F396F5 /* GoogleService-Info.plist in Resources */,
 				EFA404E45FE61F47164D6C6D /* Localizable.xcstrings in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		50D896E282CBCDC82C4E5ADB /* Copy Firebase config for this configuration */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Copy Firebase config for this configuration";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "src=\"$SRCROOT/Config/$CONFIGURATION/GoogleService-Info.plist\"\n[ -f \"$src\" ] || { echo \"error: $src is missing\"; exit 1; }\ncp \"$src\" \"$TARGET_BUILD_DIR/$UNLOCALIZED_RESOURCES_FOLDER_PATH/GoogleService-Info.plist\"\n";
+		};
+/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		2883FB6CB51685223A40BF3F /* Sources */ = {
@@ -478,6 +504,7 @@
 				7D2AAECB47D485E554D03A60 /* AVlTConnectScreenshotTests.swift in Sources */,
 				428D528900121687E946D337 /* QuickEstimateUITests.swift in Sources */,
 				CB4896FDEF754F4F16F2A699 /* ShowcaseUITests.swift in Sources */,
+				E799185D6E8E2B3BC94221FF /* StoreShotsUITests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -582,7 +609,7 @@
 					"@executable_path/Frameworks",
 					"@loader_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.buihuuminh.avitconnect.uitests;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID).uitests";
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_TARGET_NAME = "AVl-T Connect";
@@ -599,7 +626,7 @@
 					"@executable_path/Frameworks",
 					"@loader_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.buihuuminh.avitconnect.uitests;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID).uitests";
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_TARGET_NAME = "AVl-T Connect";
@@ -612,11 +639,11 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
-				CODE_SIGN_STYLE = Automatic;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "AVl-T Connect/Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = "AVl-T Connect";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_NSCameraUsageDescription = "AVl-T Connect uses the camera to photograph your room for color previews and to scan wall dimensions with LiDAR.";
 				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "AVl-T Connect lets you pick a room photo to preview paint colors. Photos stay on your device.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -627,7 +654,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.buihuuminh.avitconnect;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID)";
 				PRODUCT_MODULE_NAME = AVlTConnect;
 				PRODUCT_NAME = "AVl-T Connect";
 				SDKROOT = iphoneos;
@@ -639,6 +666,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
+				APP_BUNDLE_ID = com.buihuuminh.avitconnect;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
@@ -668,6 +696,8 @@
 				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphonesimulator*]" = "-";
+				CODE_SIGN_STYLE = Manual;
 				COPY_PHASE_STRIP = NO;
 				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
@@ -697,6 +727,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
+				APP_BUNDLE_ID = com.avltconnect.dev;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
@@ -726,6 +757,8 @@
 				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphonesimulator*]" = "-";
+				CODE_SIGN_STYLE = Manual;
 				COPY_PHASE_STRIP = NO;
 				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = dwarf;
@@ -768,7 +801,7 @@
 					"@executable_path/Frameworks",
 					"@loader_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.buihuuminh.avitconnect.tests;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID).tests";
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AVl-T Connect.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/AVl-T Connect";
@@ -781,11 +814,11 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
-				CODE_SIGN_STYLE = Automatic;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "AVl-T Connect/Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = "AVl-T Connect";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_NSCameraUsageDescription = "AVl-T Connect uses the camera to photograph your room for color previews and to scan wall dimensions with LiDAR.";
 				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "AVl-T Connect lets you pick a room photo to preview paint colors. Photos stay on your device.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -796,7 +829,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.buihuuminh.avitconnect;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID)";
 				PRODUCT_MODULE_NAME = AVlTConnect;
 				PRODUCT_NAME = "AVl-T Connect";
 				SDKROOT = iphoneos;
@@ -814,7 +847,7 @@
 					"@executable_path/Frameworks",
 					"@loader_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.buihuuminh.avitconnect.tests;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID).tests";
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AVl-T Connect.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/AVl-T Connect";

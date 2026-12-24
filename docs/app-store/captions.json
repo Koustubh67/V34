@@ -1,0 +1,324 @@
+{
+ "shots": [
+  "home",
+  "room",
+  "breakdown",
+  "colors",
+  "ideas",
+  "shopping-list"
+ ],
+ "locales": {
+  "ar-SA": [
+   "خطّط لطلاء منزلك\nفي دقائق",
+   "قِس مرة واحدة\nواعرف التكلفة",
+   "اعرف بالضبط\nكم علبة تحتاج",
+   "جرّب الألوان\nقبل الشراء",
+   "أفكار ألوان\nتناسب غرفتك",
+   "قائمة تسوّق\nجاهزة للمتجر"
+  ],
+  "ca": [
+   "Planifica la pintura\nen minuts",
+   "Mesura un cop,\nveu el cost",
+   "Quins pots comprar,\nsense dubtes",
+   "Prova colors\nabans de comprar",
+   "Idees de color\nper a la teva estança",
+   "Llista de la compra\nper a la botiga"
+  ],
+  "cs": [
+   "Naplánujte malování\nza pár minut",
+   "Jednou změřte,\nhned znáte cenu",
+   "Přesně víte,\nkolik barvy koupit",
+   "Vyzkoušejte barvy\nještě před nákupem",
+   "Nápady na barvy\npro váš pokoj",
+   "Nákupní seznam\nrovnou do obchodu"
+  ],
+  "da": [
+   "Planlæg malerarbejdet\npå få minutter",
+   "Mål én gang,\nse prisen",
+   "Køb præcis\nde rigtige spande",
+   "Prøv farverne,\nfør du køber",
+   "Farveidéer\ntil dit rum",
+   "Tag indkøbslisten\nmed i butikken"
+  ],
+  "de-DE": [
+   "Dein Streichprojekt\nin Minuten geplant",
+   "Einmal messen,\nKosten sehen",
+   "Genau die Eimer,\ndie du brauchst",
+   "Farben testen,\nbevor du kaufst",
+   "Farbideen\nfür deinen Raum",
+   "Die Einkaufsliste\nfür den Baumarkt"
+  ],
+  "el": [
+   "Σχεδιάστε το βάψιμο\nσε λίγα λεπτά",
+   "Μετρήστε μία φορά,\nδείτε το κόστος",
+   "Μάθετε ακριβώς\nπόσα κουτιά θέλετε",
+   "Δοκιμάστε χρώματα\nπριν αγοράσετε",
+   "Ιδέες χρωμάτων\nγια το δωμάτιό σας",
+   "Λίστα αγορών\nγια το κατάστημα"
+  ],
+  "en-AU": [
+   "Plan your paint job\nin minutes",
+   "Measure once,\nsee the cost",
+   "Know exactly\nwhich tins to buy",
+   "Try colours\nbefore you buy",
+   "Colour ideas\nfor your room",
+   "Take a shopping list\nto the shop"
+  ],
+  "en-CA": [
+   "Plan your paint job\nin minutes",
+   "Measure once,\nsee the cost",
+   "Know exactly\nwhich cans to buy",
+   "Try colours\nbefore you buy",
+   "Colour ideas\nfor your room",
+   "Take a shopping list\nto the store"
+  ],
+  "en-GB": [
+   "Plan your paint job\nin minutes",
+   "Measure once,\nsee the cost",
+   "Know exactly\nwhich tins to buy",
+   "Try colours\nbefore you buy",
+   "Colour ideas\nfor your room",
+   "Take a shopping list\nto the shop"
+  ],
+  "en-US": [
+   "Plan your paint job\nin minutes",
+   "Measure once,\nsee the cost",
+   "Know exactly\nwhich cans to buy",
+   "Try colors\nbefore you buy",
+   "Color ideas\nfor your room",
+   "Take a shopping list\nto the store"
+  ],
+  "es-ES": [
+   "Planifica la pintura\nen minutos",
+   "Mide una vez,\nve el coste",
+   "Sabe exactamente\nqué botes comprar",
+   "Prueba colores\nantes de comprar",
+   "Ideas de color\npara tu estancia",
+   "Lleva tu lista\na la tienda"
+  ],
+  "es-MX": [
+   "Planea tu pintura\nen minutos",
+   "Mide una vez,\nve el costo",
+   "Sabe exactamente\nqué cubetas comprar",
+   "Prueba colores\nantes de comprar",
+   "Ideas de color\npara tu cuarto",
+   "Lleva tu lista\na la tienda"
+  ],
+  "fi": [
+   "Suunnittele maalaus\nminuuteissa",
+   "Mittaa kerran,\nnäe hinta",
+   "Tiedä tarkalleen,\nmitä ostaa",
+   "Kokeile värejä\nennen ostamista",
+   "Väri-ideoita\nhuoneeseesi",
+   "Ostoslista\nmukaan kauppaan"
+  ],
+  "fr-CA": [
+   "Planifiez la peinture\nen quelques minutes",
+   "Mesurez une fois,\nvoyez le coût",
+   "Sachez exactement\nquoi acheter",
+   "Essayez les couleurs\navant d'acheter",
+   "Des idées couleur\npour votre pièce",
+   "Votre liste d'achats\npour la quincaillerie"
+  ],
+  "fr-FR": [
+   "Préparez vos peintures\nen quelques minutes",
+   "Mesurez une fois,\nvoyez le coût",
+   "Sachez exactement\nquels pots acheter",
+   "Testez les couleurs\navant d'acheter",
+   "Des idées de couleurs\npour votre pièce",
+   "Votre liste d'achats\nprête pour le magasin"
+  ],
+  "he": [
+   "תכננו את הצביעה\nתוך דקות",
+   "מודדים פעם אחת,\nורואים את העלות",
+   "יודעים בדיוק\nכמה פחים לקנות",
+   "נסו צבעים\nלפני שקונים",
+   "רעיונות לצבעים\nלחדר שלכם",
+   "רשימת קניות\nמוכנה לחנות"
+  ],
+  "hi": [
+   "Plan your paint job\nin minutes",
+   "Measure once,\nsee the cost",
+   "Know exactly\nwhich tins to buy",
+   "Try colours\nbefore you buy",
+   "Colour ideas\nfor your room",
+   "Take a shopping list\nto the shop"
+  ],
+  "hr": [
+   "Isplanirajte ličenje\nza nekoliko minuta",
+   "Izmjerite jednom,\nvidite trošak",
+   "Znajte točno\nkoliko kanti kupiti",
+   "Isprobajte boje\nprije kupnje",
+   "Ideje za boje\nza vašu sobu",
+   "Popis za kupnju\nspreman za trgovinu"
+  ],
+  "hu": [
+   "Tervezd meg a festést\npercek alatt",
+   "Mérj egyszer,\nlásd az árát",
+   "Pontosan tudod,\nhány vödör kell",
+   "Próbáld ki a színeket\nvásárlás előtt",
+   "Színötletek\na szobádhoz",
+   "Bevásárlólista\negyenesen a boltba"
+  ],
+  "id": [
+   "Rencanakan pengecatan\ndalam hitungan menit",
+   "Ukur sekali,\nlangsung tahu biayanya",
+   "Tahu persis\nberapa kaleng cat",
+   "Coba warna\nsebelum membeli",
+   "Ide warna\nuntuk ruanganmu",
+   "Daftar belanja\nsiap dibawa ke toko"
+  ],
+  "it": [
+   "Pianifica la pittura\nin pochi minuti",
+   "Misura una volta,\nvedi il costo",
+   "Solo i barattoli\nche ti servono",
+   "Prova i colori\nprima di comprare",
+   "Idee colore\nper la tua stanza",
+   "La lista della spesa\nper il negozio"
+  ],
+  "ja": [
+   "塗装の計画が\n数分で完成",
+   "一度測れば\n費用がすぐわかる",
+   "買うべき塗料缶が\nひと目でわかる",
+   "買う前に\n色を試せる",
+   "お部屋に合う\n色のアイデア",
+   "買い物リストを\nそのままお店へ"
+  ],
+  "ko": [
+   "페인트 작업 계획을\n몇 분 만에",
+   "한 번 재면\n비용이 바로 보여요",
+   "어떤 통을 살지\n정확하게",
+   "사기 전에\n색을 미리 확인",
+   "내 방에 어울리는\n색상 아이디어",
+   "쇼핑 리스트를\n매장까지 그대로"
+  ],
+  "ms": [
+   "Rancang kerja mengecat\ndalam beberapa minit",
+   "Ukur sekali,\nterus nampak kosnya",
+   "Tahu tepat\ntin mana perlu dibeli",
+   "Cuba warna\nsebelum membeli",
+   "Idea warna\nuntuk bilik anda",
+   "Senarai beli-belah\nsedia untuk ke kedai"
+  ],
+  "nl-NL": [
+   "Plan je schilderwerk\nin een paar minuten",
+   "Eén keer meten,\ndirect de kosten",
+   "Precies de blikken\ndie je nodig hebt",
+   "Probeer kleuren\nvoordat je koopt",
+   "Kleurideeën\nvoor jouw kamer",
+   "Je boodschappenlijst\nvoor de bouwmarkt"
+  ],
+  "no": [
+   "Planlegg malingen\npå få minutter",
+   "Mål én gang,\nse prisen",
+   "Kjøp akkurat\nde spannene du trenger",
+   "Prøv fargene\nfør du kjøper",
+   "Fargeideer\ntil rommet ditt",
+   "Handleliste\nklar for butikken"
+  ],
+  "pl": [
+   "Zaplanuj malowanie\nw kilka minut",
+   "Zmierz raz,\npoznaj koszt",
+   "Wiesz dokładnie,\nile puszek kupić",
+   "Wypróbuj kolory\nprzed zakupem",
+   "Pomysły na kolory\ndo twojego pokoju",
+   "Lista zakupów\ngotowa do sklepu"
+  ],
+  "pt-BR": [
+   "Planeje a pintura\nem minutos",
+   "Meça uma vez,\nveja o custo",
+   "Saiba exatamente\nquais latas comprar",
+   "Teste as cores\nantes de comprar",
+   "Ideias de cores\npara o seu cômodo",
+   "Lista de compras\npronta para a loja"
+  ],
+  "pt-PT": [
+   "Planeie a pintura\nem minutos",
+   "Meça uma vez,\nveja o custo",
+   "Saiba exatamente\nque latas comprar",
+   "Experimente as cores\nantes de comprar",
+   "Ideias de cores\npara a sua divisão",
+   "Lista de compras\npronta para a loja"
+  ],
+  "ro": [
+   "Planifică zugrăvitul\nîn câteva minute",
+   "Măsori o dată,\nvezi costul",
+   "Știi exact\nce cutii să cumperi",
+   "Încearcă culorile\nînainte să cumperi",
+   "Idei de culori\npentru camera ta",
+   "Lista de cumpărături\ngata pentru magazin"
+  ],
+  "ru": [
+   "Спланируйте покраску\nза пару минут",
+   "Измерьте один раз —\nи узнайте цену",
+   "Точно знайте,\nсколько банок купить",
+   "Примерьте цвета\nдо покупки",
+   "Идеи цвета\nдля вашей комнаты",
+   "Список покупок\nсразу для магазина"
+  ],
+  "sk": [
+   "Naplánujte maľovanie\nza pár minút",
+   "Raz odmerajte,\nhneď viete cenu",
+   "Presne viete,\nkoľko farby kúpiť",
+   "Vyskúšajte farby\nešte pred nákupom",
+   "Nápady na farby\npre vašu izbu",
+   "Nákupný zoznam\nrovno do obchodu"
+  ],
+  "sv": [
+   "Planera målningen\npå några minuter",
+   "Mät en gång,\nse kostnaden",
+   "Köp precis\nde burkar du behöver",
+   "Prova färgerna\ninnan du köper",
+   "Färgidéer\ntill ditt rum",
+   "Inköpslistan\nklar för butiken"
+  ],
+  "th": [
+   "วางแผนทาสีบ้าน\nเสร็จในไม่กี่นาที",
+   "วัดครั้งเดียว\nรู้ค่าใช้จ่ายทันที",
+   "รู้ชัดว่าต้องซื้อ\nสีกี่กระป๋อง",
+   "ลองสีก่อน\nตัดสินใจซื้อ",
+   "ไอเดียสี\nสำหรับห้องของคุณ",
+   "รายการซื้อของ\nพร้อมไปร้านค้า"
+  ],
+  "tr": [
+   "Boyamayı dakikalar\niçinde planlayın",
+   "Bir kez ölç,\nmaliyeti gör",
+   "Kaç kutu boya\nalacağını bil",
+   "Satın almadan önce\nrenkleri dene",
+   "Odana uygun\nrenk fikirleri",
+   "Alışveriş listen\nmağazaya hazır"
+  ],
+  "uk": [
+   "Сплануйте фарбування\nза кілька хвилин",
+   "Виміряйте один раз —\nі знайте ціну",
+   "Точно знайте,\nскільки банок купити",
+   "Приміряйте кольори\nдо покупки",
+   "Ідеї кольорів\nдля вашої кімнати",
+   "Список покупок\nодразу для магазину"
+  ],
+  "vi": [
+   "Lên kế hoạch sơn nhà\nchỉ trong vài phút",
+   "Đo một lần,\nbiết ngay chi phí",
+   "Biết chính xác\ncần mua mấy thùng sơn",
+   "Thử màu sơn\ntrước khi mua",
+   "Gợi ý màu sắc\ncho căn phòng của bạn",
+   "Danh sách mua sắm\nsẵn sàng ra cửa hàng"
+  ],
+  "zh-Hans": [
+   "刷漆计划\n几分钟搞定",
+   "量一次\n马上看到费用",
+   "该买几桶漆\n一清二楚",
+   "购买之前\n先试试颜色",
+   "适合你房间的\n配色灵感",
+   "购物清单\n直接带去门店"
+  ],
+  "zh-Hant": [
+   "油漆計畫\n幾分鐘搞定",
+   "量一次\n立刻看到費用",
+   "該買幾桶漆\n一清二楚",
+   "購買之前\n先試試顏色",
+   "適合你房間的\n配色靈感",
+   "購物清單\n直接帶去店裡"
+  ]
+ }
+}

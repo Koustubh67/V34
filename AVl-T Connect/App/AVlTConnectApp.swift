@@ -10,6 +10,11 @@ struct AVlTConnectApp: App {
     init() {
         #if DEBUG
         if DemoMode.isActive {
+            if DemoMode.isFreshStart {
+                // As on a first install: the introduction shows and nothing typed earlier is kept.
+                AppPreferences.resetAll()
+                UserDefaults.standard.removeObject(forKey: LaunchFlow.onboardingKey)
+            }
             let demo = AppDependencies.inMemory()
             if !DemoMode.startsEmpty { DemoMode.seed(demo.store) }
             _dependencies = State(initialValue: demo)

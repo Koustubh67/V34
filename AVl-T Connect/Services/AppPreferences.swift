@@ -43,7 +43,7 @@ enum AppPreferences {
         }
     }
 
-    /// Room dimensions are usually quoted in feet in the US and India.
+    /// Regions where room dimensions are usually quoted in feet; elsewhere the locale decides.
     private static var localeUnit: UnitSystem {
         switch Locale.current.region?.identifier {
         case "US", "IN": return .feet

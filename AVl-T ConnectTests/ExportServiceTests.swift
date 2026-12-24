@@ -15,7 +15,7 @@ final class ExportServiceTests: XCTestCase {
         bedroom.name = "Master Bedroom"
         bedroom.includePrimer = true
         bedroom.primerPricePerUnit = 190
-        let project = Project(name: "3BHK Apartment Repaint", currencySymbol: "₹", unitSystem: .meters, rooms: [living, bedroom])
+        let project = Project(name: "Apartment Repaint", currencySymbol: "₹", unitSystem: .meters, rooms: [living, bedroom])
 
         let url = try ExportService().makePDF(project: project, summary: engine.summary(for: project))
         let document = try XCTUnwrap(PDFDocument(url: url))

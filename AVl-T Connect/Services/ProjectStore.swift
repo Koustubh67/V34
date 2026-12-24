@@ -33,7 +33,7 @@ final class ProjectStore {
     @ObservationIgnored private var listener: RepositoryListener?
     @ObservationIgnored private var pendingWrites: [(String) -> Void] = []
     @ObservationIgnored private var started = false
-    @ObservationIgnored private let log = Logger(subsystem: "com.buihuuminh.avitconnect", category: "ProjectStore")
+    @ObservationIgnored private let log = Logger(subsystem: Bundle.main.bundleIdentifier ?? "AVlTConnect", category: "ProjectStore")
 
     init(repository: ProjectRepositoryProtocol?, auth: AuthServicing?, imageStore: LocalImageStore) {
         self.repository = repository

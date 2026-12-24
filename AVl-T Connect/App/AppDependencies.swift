@@ -27,8 +27,10 @@ final class AppDependencies {
         self.showcaseLookup = showcaseLookup
     }
 
+    /// Unit tests (hosted in the app), or UI tests launching it with `--ui-testing`: in memory, no Firebase.
     static var isRunningTests: Bool {
         ProcessInfo.processInfo.environment["XCTestConfigurationFilePath"] != nil
+            || ProcessInfo.processInfo.arguments.contains("--ui-testing")
     }
 
     /// Firebase-backed dependencies. Call after `FirebaseApp.configure()`.

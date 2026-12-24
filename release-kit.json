@@ -1,0 +1,66 @@
+{
+  "app": "AVl-T Connect",
+  "spec": "project.yml",
+  "kitDir": "AVl-T-Connect-Release-Kit",
+  "plistDest": "Config/GoogleService-Info.plist",
+  "rewrite": {
+    "Config/$CONFIGURATION/": "Config/"
+  },
+  "docs": {
+    "Metadata.md": "docs/release-kit/metadata.md",
+    "Video-Steps.md": "docs/release-kit/video-steps.md"
+  },
+  "debug": {
+    "config": "Debug",
+    "preset": "debug",
+    "plist": "Config/Debug/GoogleService-Info.plist",
+    "team": "",
+    "ownWords": [
+      "kishoredubey",
+      "Kishore",
+      "kishore",
+      "Koustubh",
+      "koustubh",
+      "Dubey",
+      "dubey"
+    ],
+    "purpose": "Dev build for recording the app video and screenshots on the Simulator. Not for App Store upload. It uses its own dev bundle ID and dev Firebase app, so it never touches the product's data.",
+    "schemes": {
+      "AVl-T Connect Demo": [
+        "-demoData",
+        "-skipOnboarding",
+        "-appearanceMode 2"
+      ],
+      "AVl-T Connect Fresh start": [
+        "-resetData",
+        "-appearanceMode 2"
+      ]
+    },
+    "steps": [
+      "Pick the **AVl-T Connect Demo** scheme and an iPhone simulator, then press Run. It opens on Projects with sample projects, in dark mode, with nothing to set up.",
+      "Follow `../Video-Steps.md` for the shot list."
+    ],
+    "info": {}
+  },
+  "production": {
+    "config": "Release",
+    "preset": "release",
+    "plist": "Config/Release/GoogleService-Info.plist",
+    "team": "",
+    "dropTargets": [
+      "AVl-T ConnectTests",
+      "AVl-T ConnectUITests"
+    ],
+    "purpose": "Product build for archiving and uploading to App Store Connect.",
+    "steps": [
+      "In the Apple Developer account, register the App ID `com.buihuuminh.avitconnect` (no extra capabilities: no App Group, no extensions), then create an App Store distribution profile for it.",
+      "Signing is manual: under Signing & Capabilities, set your team and pick that profile for the **AVl-T Connect** target.",
+      "Choose **Any iOS Device (arm64)**, then Product → Archive → Distribute App → App Store Connect.",
+      "Fill in the listing with the asc tool from `../asc/` (add the API key, issuer ID, app ID and Apple account email to `asc/config.json`, and `AuthKey_<id>.p8` next to it, first), or by hand from `../Metadata.md`."
+    ]
+  },
+  "screenshots": {
+    "from": "asc",
+    "to": "asc"
+  }
+}

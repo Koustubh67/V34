@@ -335,7 +335,7 @@ struct ChoiceChip: View {
     }
 }
 
-/// Small status capsule, e.g. "Optional" or "Saves ₹650".
+/// Small status capsule, e.g. "Optional" or "Saves $65".
 struct Tag: View {
     let text: String
     var systemImage: String?

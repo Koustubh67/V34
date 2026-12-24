@@ -1,0 +1,57 @@
+1. HOW TO SEE THE APP'S CORE FEATURE IN 2 MINUTES
+
+No account, sign-in or demo credentials are needed.
+
+1. Launch. After the splash, the introduction appears on a first run.
+   Tap "Continue", "Continue", then "Get Started" (or "Skip").
+2. On Projects, tap "Quick estimate, no photo needed". Type a room
+   length, width and height. The bar at the bottom shows the cans to
+   buy and the cost straight away; tap "Details" for the full math.
+3. Under "Doors & windows", tap + to count them. Under "Coats &
+   primer", pick what's on the wall now and tap "Use Recommendation".
+   Tap "Save Room".
+4. Tap "New Project", pick two or more rooms, fill one in, then tap
+   "Shopping List" and "Share Store Checklist (PDF)".
+5. In a room, tap "Try on My Wall", then "Choose Photo". Tap a wall in
+   the photo to paint it; "Compare" shows before and after. Tap
+   "Use <color name>" to take the color into the estimate.
+6. The Colors tab has popular colors, palettes, "Make your own color"
+   and "Get color ideas".
+7. "Scan Room" (room size by LiDAR) shows only on devices with LiDAR.
+
+2. FUNCTION AND TARGET AUDIENCE
+
+For homeowners, renters, DIY painters and independent painters
+planning an interior paint job. The user enters (or scans) a room's
+size, doors and windows, coats and paint price, and gets the paintable
+area, the paint needed, the cheapest combination of can sizes and the
+cost. They can preview a color on a photo of their own wall, and share
+a shopping list PDF with a paint store or painter.
+
+3. EXTERNAL SERVICES
+
+- Firebase Authentication (Google), anonymous sign-in: a random ID so
+  projects can be saved. No email, phone or name is collected.
+- Firebase Realtime Database (Google): the user's projects and rooms
+  (names, sizes, colors, prices), stored under that anonymous ID, and
+  read-only typical paint prices.
+- Firebase Remote Config (Google): whether a web page from the
+  developer's site is shown after the splash (see 4).
+- Color ideas, optional: only after the user taps "Allow", their
+  answers (room, daylight, mood and any note) are sent through the
+  developer's server to an AI service. Photos, the user's name and
+  projects are never sent. "Built-in ideas only" keeps it offline.
+Room photos are processed on the device (Core Image and Vision) and
+never uploaded. The camera is used only for "Take Photo" and
+"Scan Room". No ads, no analytics SDK, no tracking.
+
+4. REGIONAL DIFFERENCES
+
+A web page from the developer's site can be switched on per country
+or region (Firebase Remote Config). Where it is on, it is shown after
+the splash. Default units follow the device's region (feet in the US).
+The features are the same everywhere.
+
+5. IN-APP PURCHASE
+
+None. The app is free, with no ads.

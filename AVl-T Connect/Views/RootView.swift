@@ -115,7 +115,7 @@ enum LaunchFlow {
     /// Demo mode, tests and `-skipOnboarding` go straight to the app (no splash, no company page).
     static var skipsIntro: Bool {
         #if DEBUG
-        if ProcessInfo.processInfo.arguments.contains("-showIntro") { return false }
+        if ProcessInfo.processInfo.arguments.contains("-showIntro") || DemoMode.isFreshStart { return false }
         if DemoMode.isActive { return true }
         #endif
         return AppDependencies.isRunningTests || ProcessInfo.processInfo.arguments.contains("-skipOnboarding")

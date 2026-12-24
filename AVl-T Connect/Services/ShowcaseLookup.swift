@@ -32,7 +32,7 @@ final class FirebaseShowcaseLookup: ShowcaseLookup {
 
     private let remoteConfig: RemoteConfig
     private let database: Database
-    private let log = Logger(subsystem: "com.buihuuminh.avitconnect", category: "Showcase")
+    private let log = Logger(subsystem: Bundle.main.bundleIdentifier ?? "AVlTConnect", category: "Showcase")
 
     /// Call after `FirebaseApp.configure()`.
     init(remoteConfig: RemoteConfig = .remoteConfig(), database: Database = .database()) {

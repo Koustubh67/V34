@@ -15,8 +15,11 @@ open "AVl-T Connect.xcodeproj"  # scheme: "AVl-T Connect"
 ```
 
 Requirements: Xcode 16.4+, iOS 17+. Firebase iOS SDK is pinned to 12.x (13.x needs Xcode 26).
-Bundle ID is `com.buihuuminh.avitconnect`, matching the iOS app registered in the production Firebase
-project `avl-t-connect` (`AVl-T Connect/Resources/GoogleService-Info.plist`). Keep them in sync if either changes.
+
+Two configurations that differ only in `APP_BUNDLE_ID` (`project.yml`): **Debug** is the dev build (dev
+bundle ID, dev Firebase app), **Release** the product build. Each has its own Firebase plist in
+`Config/<Configuration>/GoogleService-Info.plist` (gitignored), copied into the app at build time; its
+`BUNDLE_ID` must equal that configuration's `APP_BUNDLE_ID`. Signing is manual everywhere.
 
 ## Firebase
 
@@ -87,15 +90,25 @@ AVl-T Connect/
 
 ## Demo mode & screenshots (Debug builds only)
 
-Launch with `-demo` for in-memory sample projects (no Firebase), or `-demo empty` for a first launch.
-Add `-demoRoute project|room|newroom` and/or `-demoSheet new|summary|breakdown|colors|visualizer|advanced|opening`
-to open a specific screen. To capture every screen:
+Launch with `-demo` or `-demoData` for in-memory sample projects (no Firebase), `-demo empty` for no projects,
+or `-resetData` for a fresh install (in memory, with the splash and introduction). `--ui-testing` (any build)
+keeps everything in memory without Firebase. Add `-demoRoute project|room|newroom` and/or
+`-demoSheet new|summary|breakdown|colors|visualizer|advanced|opening|advisor` to open a specific screen.
+`-appearanceMode 2` forces dark mode. To capture every screen:
 
 ```sh
 TEST_RUNNER_AVLTCONNECT_UI_SCREENSHOTS=/tmp/shots xcodebuild test -project "AVl-T Connect.xcodeproj" \
   -scheme "AVl-T Connect" -destination 'platform=iOS Simulator,name=iPhone 16 Pro' \
   -only-testing:"AVl-T ConnectUITests/AVlTConnectScreenshotTests"
 ```
+
+## Release kit
+
+`release-kit-tools/README.md` is the full guide. In short: `StoreShotsUITests` captures the App Store shots
+(dark mode, demo data) into `docs/app-store/raw/` on an iPhone 16 Pro / iPhone 17 simulator (1206×2622);
+`scripts/make-store-screenshots.swift` frames them with the captions in `docs/app-store/captions.json` into
+`asc/screenshots/`; `python3 release-kit-tools/release_kit.py .` then builds `AVl-T-Connect-Release-Kit/`
+(Debug, Production, asc, Metadata, Video steps) from `release-kit.json`. Edit the app or those inputs, never the kit.
 
 ## Tests
 

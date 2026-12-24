@@ -72,7 +72,7 @@ final class LaunchGateModel {
     @ObservationIgnored private var progress = Progress()
     @ObservationIgnored private var started = false
     /// Launch timings, in Console.app under category "Showcase".
-    @ObservationIgnored private let log = Logger(subsystem: "com.buihuuminh.avitconnect", category: "Showcase")
+    @ObservationIgnored private let log = Logger(subsystem: Bundle.main.bundleIdentifier ?? "AVlTConnect", category: "Showcase")
     @ObservationIgnored private let startTime = ContinuousClock.now
 
     private var elapsed: String {

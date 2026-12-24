@@ -18,7 +18,7 @@ enum RoomKind: String, CaseIterable, Identifiable {
 
     var title: LocalizedStringKey {
         switch self {
-        case .hall: return "Hall"
+        case .hall: return "Living Room"
         case .bedroom: return "Bedroom"
         case .kitchen: return "Kitchen"
         case .balcony: return "Balcony"
